@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://alx-estudioweb.netlify.app/sitemap.xml
+Sitemap: https://www.alexandraferrera.es/sitemap.xml

@@ -2,6 +2,14 @@
 [build]
   publish = "."
 
+# La dirección antigua de Netlify lleva al dominio propio, manteniendo la ruta.
+# alexandraferrera.es → www lo hace Netlify al ser www el dominio principal.
+[[redirects]]
+  from = "https://alx-estudioweb.netlify.app/*"
+  to = "https://www.alexandraferrera.es/:splat"
+  status = 301
+  force = true
+
 # Cabeceras de seguridad para todas las páginas.
 # La política de contenido solo permite recursos de la propia web: si algún día
 # se añade un servicio externo (analítica, reservas incrustadas...), hay que

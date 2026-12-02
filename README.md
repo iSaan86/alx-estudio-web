@@ -1,6 +1,6 @@
-# ALX Estudio Web
+# Alexandra Ferrera · Diseño y desarrollo web
 
-Web de ALX Estudio Web, el estudio de diseño y desarrollo web de Alexandra Ferrera (Jerez de la Frontera).
+Web profesional de Alexandra Ferrera, diseñadora y desarrolladora web en Jerez de la Frontera: https://www.alexandraferrera.es. La identidad visual sigue siendo la de ALX (logotipo, colores y estilo).
 
 Web estática hecha a mano con HTML5, CSS3 y un poco de JavaScript (solo para las galerías de proyectos y el botón de volver arriba), sin dependencias ni proceso de compilación. Se publica en Netlify automáticamente con cada cambio en la rama `main`.
 
@@ -46,18 +46,16 @@ Abre la carpeta en VS Code y usa la extensión Live Server, o abre `index.html` 
 - La política de seguridad de `netlify.toml` solo permite recursos de la propia web. Si se añade un servicio externo (analítica, reservas...), hay que añadir su dominio allí.
 - Imágenes y vídeos se guardan un día en el navegador: si sustituyes un archivo con el mismo nombre, quien ya lo vio puede tardar hasta un día en ver el nuevo.
 
-## Al pasar al dominio propio
+## Dominio y correo
 
-1. En Netlify, añadir el dominio y activar HTTPS. El subdominio `netlify.app` redirige solo al dominio principal.
-2. Sustituir `https://alx-estudioweb.netlify.app` por el dominio nuevo en canonical, og:url, og:image, datos estructurados (`index.html`), `sitemap.xml` y `robots.txt`.
-3. Cambiar `alx.estudioweb@gmail.com` por el correo profesional en todas las páginas (pie, contacto, inicio, servicios, agencias y textos legales) y en los datos estructurados.
-4. Dar de alta el dominio nuevo en Search Console y enviar el sitemap.
+- Dirección principal: `https://www.alexandraferrera.es`. `alexandraferrera.es` redirige a ella porque está marcada como dominio principal en Netlify, y `alx-estudioweb.netlify.app` por la regla de `netlify.toml`.
+- El dominio está en Hostinger y su DNS se gestiona allí, porque el correo (`hola@alexandraferrera.es`) funciona con él. Para la web solo hay dos registros: `A` en `@` hacia el balanceador de Netlify y `CNAME` en `www` hacia `alx-estudioweb.netlify.app`. No se tocan los registros MX ni TXT.
+- Si cambia el dominio, hay que sustituirlo en canonical, og:url, og:image, datos estructurados (`index.html`), `sitemap.xml` y `robots.txt`.
 
 ## Pendiente
 
 Busca `PENDIENTE` en el código:
 
 - `privacidad.html`: actualizar los datos que se recogen si cambia el formulario y confirmar la garantía de transferencia de Netlify y Google.
-- Las etiquetas Open Graph usan `https://alx-estudioweb.netlify.app/`: cambiarlas si se pasa a un dominio propio (ver «Al pasar al dominio propio»).
 
 Comprobado el 29/10/2026: ninguna página publicada instala cookies (ni cabeceras `Set-Cookie` ni `document.cookie`).

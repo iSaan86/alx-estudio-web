@@ -1,5 +1,5 @@
 /* ==========================================================================
-   ALX Estudio Web · Galerías, botón de volver arriba y entrada de bloques
+   Alexandra Ferrera · Galerías, botón de volver arriba y entrada de bloques
    Sin JavaScript, cada galería se desliza con el dedo o la barra de
    desplazamiento y cada imagen abre su archivo. Este script añade los
    botones, el contador y la vista ampliada de imágenes y vídeos. Todo el
